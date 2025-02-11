@@ -11,22 +11,22 @@
 ## Fri February 7, 2025
 - All members met through discord to discuss breakdown of tasks for Project Part II.
 - Decided on the breakdown below:    
-Joao      : US 01.01.01-01.06.01     
-Liqi      : US 02.01.01 - US 03.01.01    
-Eason     : US 04.01.01 - US 04.04.01 & US 07.01.01     
-Luis      : US 05.01.01 - US 05.05.01       
-James     : US 05.06.01 - US 06.04.01       
-Sheldon   : Get started on UI Mockups     
+-- Joao      : US 01.01.01-01.06.01     
+-- Liqi      : US 02.01.01 - US 03.01.01    
+-- Eason     : US 04.01.01 - US 04.04.01 & US 07.01.01     
+-- Luis      : US 05.01.01 - US 05.05.01       
+-- James     : US 05.06.01 - US 06.04.01       
+-- Sheldon   : Get started on UI Mockups     
 - Planned another meeting for February 9
 
 ## Sun February 9, 2025
 - All members met online to continue o discuss Project Part II.    
 - Went over work done by each member for feedback.    
 - As a group, created a draft of what our CRC cards would include.    
-- Separated tasks between members to further discuss work done on Wednesay lab.    
-Luis     : Mood, Mood Array Adapter, Map
-Joao     : Image, MainPage(following page), NotificationPage
-Eason    : SearchPage, User, SignUp
-Liqi     : ProfilePage, DataBaseManager
-James    : Emotional states, Login, MapsPage?
-Sheldon  : Work on UI Mockups
+- Separated tasks between members to further discuss work done on Wednesay lab.      
+-- Luis     : Mood, Mood Array Adapter, Map.    
+-- Joao     : Image, MainPage(following page), NotificationPage.    
+-- Eason    : SearchPage, User, SignUp.    
+-- Liqi     : ProfilePage, DataBaseManager.    
+-- James    : Emotional states, Login, MapsPage?    
+-- Sheldon  : Work on UI Mockups.    
