@@ -30,3 +30,6 @@
 -- Liqi     : ProfilePage, DataBaseManager.    
 -- James    : Emotional states, Login, MapsPage?    
 -- Sheldon  : Work on UI Mockups.    
+
+## Wed Feb 12, 2025
+- All members met excluding Sheldon (was sick).
