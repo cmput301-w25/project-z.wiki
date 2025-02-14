@@ -1,4 +1,4 @@
 ## UI Mockup
 
 
-![UI Mockups P2](https://github.com/user-attachments/assets/4422ad27-3b4b-446f-8825-f83e6c4150fe)
+![UI Mockups](https://github.com/user-attachments/assets/bcc0e94c-f492-477b-9cc3-6436ee53210d)
