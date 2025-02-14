@@ -2,5 +2,4 @@
 
 Below are our CRC cards defined as of Part II.
 
-
-![Zcrc](https://github.com/user-attachments/assets/1cf1d6a4-9ca5-4484-9553-9665e7bd0cf8)
+![CRC drawio](https://github.com/user-attachments/assets/70f735c0-f1f1-4f1a-8e27-561eef6fd4d2)
