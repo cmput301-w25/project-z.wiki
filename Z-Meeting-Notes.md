@@ -33,3 +33,13 @@
 
 ## Wed Feb 12, 2025
 - All members met excluding Sheldon (was sick).
+
+## Wed Feb 18, 2025
+- All members split up work
+- Sheldon and Liqi are doing UI
+- Rest of the 4 members are doing the CRC tables and making skeletons for the CRC tables 
+- Luis is doing row 4
+- Joao is doing row 1
+- James is doing row 2
+- Eason is doing row 3
+
