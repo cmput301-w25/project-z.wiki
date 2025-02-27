@@ -45,7 +45,7 @@
 
 ## Wed Feb 26, 2025
 - All members met during lab
-- Sheldon:
+- Sheldon: Finished implementing UI for notification page, built card to be displayed in recycle view, and will be working on search page next. 
 - Liqi: 
 - Joao: Finished creating classes but no functionality implemented yet. Plan to finish a couple issues during the weekend.
 - Luis: Finished creating classes for User, AccessAppActivity, Profile Activity, and DatabaseManager (Main componnents with example variables).
