@@ -43,3 +43,11 @@
 - James is doing row 2
 - Eason is doing row 3
 
+## Wed Feb 26, 2025
+- All members met during lab
+- Sheldon:
+- Liqi: 
+- Joao: Finished creating classes but no functionality implemented yet. Plan to finish a couple issues during the weekend.
+- Luis: Finished creating classes for User, AccessAppActivity, Profile Activity, and DatabaseManager (Main componnents with example variables).
+- James:
+- Eason: 
