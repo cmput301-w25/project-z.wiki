@@ -51,3 +51,12 @@
 - Luis: Finished creating classes for User, AccessAppActivity, Profile Activity, and DatabaseManager (Main componnents with example variables).
 - James:
 - Eason: 
+
+## Wed Mar 5, 2025 
+- All members met during lab
+- Sheldon: 
+- Liqi: 
+- Joao: Finished some of the classes to be used by the notification page that will display follow requests. Planning on finishing the page with all the functionality.
+- Luis: 
+- James:
+- Eason: 
