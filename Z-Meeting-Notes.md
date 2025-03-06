@@ -57,6 +57,6 @@
 - Sheldon: Built XML files for search page, notification page, and map page. Also created all custom alert dialogs and started building out logic the add mood events.
 - Liqi: 
 - Joao: Finished some of the classes to be used by the notification page that will display follow requests. Planning on finishing the page with all the functionality.
-- Luis: 
+- Luis: Implemented signup/login functionalities and offline persistence. Added their respective classes to the uml.
 - James:
 - Eason: 
