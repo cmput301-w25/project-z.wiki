@@ -49,7 +49,7 @@
 - Liqi: 
 - Joao: Finished creating classes but no functionality implemented yet. Plan to finish a couple issues during the weekend.
 - Luis: Finished creating classes for User, AccessAppActivity, Profile Activity, and DatabaseManager (Main componnents with example variables).
-- James:
+- James: Finished creating classes for NotificationActivity, MapActivity, Map. Will be working on functionality next.
 - Eason: 
 
 ## Wed Mar 5, 2025 
