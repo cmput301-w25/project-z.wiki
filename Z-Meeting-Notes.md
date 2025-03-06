@@ -46,7 +46,7 @@
 ## Wed Feb 26, 2025
 - All members met during lab
 - Sheldon: Finished implementing UI for notification page, built card to be displayed in recycle view, and will be working on search page next. 
-- Liqi: 
+- Liqi: Finished implementingUT for login page and sign in page, and will be working on Main feed and Profile page.
 - Joao: Finished creating classes but no functionality implemented yet. Plan to finish a couple issues during the weekend.
 - Luis: Finished creating classes for User, AccessAppActivity, Profile Activity, and DatabaseManager (Main componnents with example variables).
 - James: Finished creating classes for NotificationActivity, MapActivity, Map. Will be working on functionality next.
@@ -55,7 +55,7 @@
 ## Wed Mar 5, 2025 
 - All members met during lab
 - Sheldon: Built XML files for search page, notification page, and map page. Also created all custom alert dialogs and started building out logic the add mood events.
-- Liqi: 
+- Liqi: Finished xml files for main feed page and profile page. Will working on code for mood card this week.
 - Joao: Finished some of the classes to be used by the notification page that will display follow requests. Planning on finishing the page with all the functionality.
 - Luis: Implemented signup/login functionalities and offline persistence. Added their respective classes to the uml.
 - James: Implemented Map onto the page so it shows as well as filter. Working on dropping a pinpoint and asking user for location permissions.
