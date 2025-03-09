@@ -20,7 +20,7 @@
 - Planned another meeting for February 9
 
 ## Sun February 9, 2025
-- All members met online to continue o discuss Project Part II.    
+- All members met online to continue to discuss Project Part II.    
 - Went over work done by each member for feedback.    
 - As a group, created a draft of what our CRC cards would include.    
 - Separated tasks between members to further discuss work done on Wednesay lab.      
@@ -58,5 +58,16 @@
 - Liqi: Finished xml files for main feed page and profile page. Will working on code for mood card this week.
 - Joao: Finished some of the classes to be used by the notification page that will display follow requests. Planning on finishing the page with all the functionality.
 - Luis: Implemented signup/login functionalities and offline persistence. Added their respective classes to the uml.
-- James: Implemented Map onto the page so it shows as well as filter. Working on dropping a pinpoint and asking user for location permissions.
+- James: Implemented Map onto the page so it shows as well as filter. Working on add mood to database to help out others in the group
+- Eason: 
+
+
+
+## Sun Mar 9, 2025
+- All members met online to discuss and finish up Project Part III.
+- Sheldon: 
+- Liqi: 
+- Joao: 
+- Luis: 
+- James: Finished adding to database and will finish up on 
 - Eason: 
