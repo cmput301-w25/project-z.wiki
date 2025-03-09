@@ -59,7 +59,7 @@
 - Joao: Finished some of the classes to be used by the notification page that will display follow requests. Planning on finishing the page with all the functionality.
 - Luis: Implemented signup/login functionalities and offline persistence. Added their respective classes to the uml.
 - James: Implemented Map onto the page so it shows as well as filter. Working on add mood to database to help out others in the group
-- Eason: 
+- Eason: Implemented adding a social situation when the add mood event dialog shows up and worked on edit an event.
 
 
 
