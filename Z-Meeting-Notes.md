@@ -69,5 +69,5 @@
 - Liqi: 
 - Joao: 
 - Luis: 
-- James: Finished adding to database and will finish up on 
+- James: Finished adding to database as well as bottom nav bar. Will finish up on
 - Eason: 
