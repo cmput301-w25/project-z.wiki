@@ -2,7 +2,6 @@
 
 Please download the pdf for better visual clarity.
 
-[Story Board.pdf](https://github.com/user-attachments/files/18805089/UI.Mockups.P2.2.pdf)
+[Storyboard Sequence.pdf](https://github.com/user-attachments/files/19170919/Storyboard.Sequence.pdf)
 
-
-![UI Mockups P2](https://github.com/user-attachments/assets/87baefff-7974-46b7-a357-f307f969f1be)
+![Storyboard Sequence](https://github.com/user-attachments/assets/69790dd0-047e-4337-8821-21132e773bce)
