@@ -65,7 +65,7 @@
 
 ## Sun Mar 9, 2025
 - All members met online to discuss and finish up Project Part III.
-- Sheldon: 
+- Sheldon: Implemented with help, the add, edit, and delete user functionality to profile page. Did some UI testing, mock testing, and some JavaDocs. Ensured consistency with database.
 - Liqi: 
 - Joao: 
 - Luis: 
