@@ -7,4 +7,4 @@ You can navigate to one of the following for more information:
 * [CRC Cards](https://github.com/cmput301-w25/project-z/wiki/CRC-Cards)
 * [UI Mockup](https://github.com/cmput301-w25/project-z/wiki/UI-Mockup)
 * [Story Board](https://github.com/cmput301-w25/project-z/wiki/Story-Board)
-* [UML Diagram]()
+* [UML Class Diagram](https://github.com/cmput301-w25/project-z/wiki/UML-Class-Diagrams)
