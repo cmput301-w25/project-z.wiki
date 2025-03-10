@@ -68,6 +68,6 @@
 - Sheldon: Implemented with help, the add, edit, and delete user functionality to profile page. Did some UI testing, mock testing, and some JavaDocs. Ensured consistency with database.
 - Liqi: 
 - Joao: 
-- Luis: 
+- Luis: Added javadocs to each file. Implemeneted UI tests for login and signup. Updated CRC cards.
 - James: Finished adding to database as well as bottom nav bar. Will finish up on
 - Eason: 
