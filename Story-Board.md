@@ -2,6 +2,6 @@
 
 Please download the pdf for better visual clarity.
 
-[Storyboard Sequence.pdf](https://github.com/user-attachments/files/19170919/Storyboard.Sequence.pdf)
+[Storyboard Sequence.pdf](https://github.com/user-attachments/files/19171095/Storyboard.Sequence.1.pdf)
 
-![Storyboard Sequence](https://github.com/user-attachments/assets/69790dd0-047e-4337-8821-21132e773bce)
+![Storyboard Sequence](https://github.com/user-attachments/assets/d7d8dd93-941a-47bc-8139-12fc0509597a)
