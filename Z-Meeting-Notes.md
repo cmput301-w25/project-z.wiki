@@ -67,7 +67,7 @@
 - All members met online to discuss and finish up Project Part III.
 - Sheldon: Implemented with help, the add, edit, and delete user functionality to profile page. Did some UI testing, mock testing, and some JavaDocs. Ensured consistency with database.
 - Liqi: 
-- Joao: 
+- Joao: Helped update UML and project issues. Did JavaDocs for notification classes.
 - Luis: Added javadocs to each file. Implemeneted UI tests for login and signup. Updated CRC cards.
 - James: Finished adding to database as well as bottom nav bar. Will finish up on
 - Eason: 
