@@ -71,3 +71,14 @@
 - Luis: Added javadocs to each file. Implemeneted UI tests for login and signup. Updated CRC cards.
 - James: Finished adding to database as well as bottom nav bar. Will finish up on
 - Eason: 
+
+
+## WED Mar 12, 2025
+- All members attended, did a demonstration of current app. Assigned Features for the next 3 weeks.
+- Updates will be posted next week
+- Sheldon: Assigned: Private and public moods, Emoticons
+- Liqi: Assigned: Camera / Image. 
+- Joao: Assigend: Search for users.
+- Luis: Assigend: For you page
+- James: Assigned: Map
+- Eason: Assigned: Profile filters
