@@ -85,7 +85,7 @@
 
 ## WED Mar 19, 2025
 - All members attended and discussed what was finished/in progress
-- Sheldon:
+- Sheldon: added mood emojis and private/public functionality
 - Liqi: 
 - Joao: 
 - Luis: 
@@ -94,7 +94,7 @@
 
 ## WED Mar 26, 2025
 - All members attended and discussed what was finished/in progress
-- Sheldon:
+- Sheldon: updated all UI 
 - Liqi: 
 - Joao: 
 - Luis: 
@@ -103,7 +103,7 @@
 
 ## SUN Mar 30, 2025
 - All members attended and merged all branches as well as added finishing touches
-- Sheldon:
+- Sheldon: cleaned up UI and added user commenting 
 - Liqi: 
 - Joao: 
 - Luis: 
