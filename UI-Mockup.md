@@ -2,6 +2,7 @@
 
 Please download the pdf for better visual clarity.
 
-[UI Mockups P2.pdf](https://github.com/user-attachments/files/19542215/UI.Mockups.P2.pdf)
+[New UI Mockups.pdf](https://github.com/user-attachments/files/19542406/Group.1.2.pdf)
 
-![UI Mockupsss](https://github.com/user-attachments/assets/0e52b4ba-edcc-466d-97f0-edc48f23139a)
+![UI Mockups](https://github.com/user-attachments/assets/092072f8-38e9-470d-b86f-a5d5ce89c5b6)
+
