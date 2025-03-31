@@ -88,7 +88,7 @@
 - Sheldon: added mood emojis and private/public functionality
 - Liqi: 
 - Joao: 
-- Luis: 
+- Luis: started logic for the for you page
 - James: Finished map pins for current user
 - Eason:
 
@@ -97,7 +97,7 @@
 - Sheldon: updated all UI 
 - Liqi: 
 - Joao: 
-- Luis: 
+- Luis: Discussed current state of For You feature and began working on changes
 - James: Working on filtering and 5km filter.
 - Eason:
 
