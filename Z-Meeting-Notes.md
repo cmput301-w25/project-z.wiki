@@ -50,7 +50,7 @@
 - Joao: Finished creating classes but no functionality implemented yet. Plan to finish a couple issues during the weekend.
 - Luis: Finished creating classes for User, AccessAppActivity, Profile Activity, and DatabaseManager (Main componnents with example variables).
 - James: Finished creating classes for NotificationActivity, MapActivity, Map. Will be working on functionality next.
-- Eason: 
+- Eason: Worked on adding a social situation when the add mood event dialog shows up and worked on edit an event.
 
 ## Wed Mar 5, 2025 
 - All members met during lab
@@ -66,11 +66,11 @@
 ## Sun Mar 9, 2025
 - All members met online to discuss and finish up Project Part III.
 - Sheldon: Implemented with help, the add, edit, and delete user functionality to profile page. Did some UI testing, mock testing, and some JavaDocs. Ensured consistency with database.
-- Liqi: 
+- Liqi: Working on camera / Image feature
 - Joao: Helped update UML and project issues. Did JavaDocs for notification classes.
 - Luis: Added javadocs to each file. Implemeneted UI tests for login and signup. Updated CRC cards.
 - James: Finished adding to database as well as bottom nav bar. Will finish up on
-- Eason: 
+- Eason: Finished adding a social situation when the add mood event dialog shows up and worked on edit an event.
 
 
 ## WED Mar 12, 2025
@@ -86,29 +86,29 @@
 ## WED Mar 19, 2025
 - All members attended and discussed what was finished/in progress
 - Sheldon: added mood emojis and private/public functionality
-- Liqi: 
-- Joao: 
+- Liqi: Working on camera / Image feature
+- Joao: Discussed logic for notification activity and private users in database
 - Luis: started logic for the for you page
 - James: Finished map pins for current user
-- Eason:
+- Eason: Discussed filters for following page
 
 ## WED Mar 26, 2025
 - All members attended and discussed what was finished/in progress
 - Sheldon: updated all UI 
-- Liqi: 
-- Joao: 
+- Liqi:  Working on camera / Image feature
+- Joao: Implemented notification activity and private user, database logic
 - Luis: Discussed current state of For You feature and began working on changes
 - James: Working on filtering and 5km filter.
-- Eason:
+- Eason: Working on implementing filters for Following Page
 
 ## SUN Mar 30, 2025
 - All members attended and merged all branches as well as added finishing touches
 - Sheldon: cleaned up UI and added user commenting 
-- Liqi: 
-- Joao: 
+- Liqi:  Working on camera / Image feature
+- Joao: Finished live Notifications
 - Luis: Finished Wow factor (For You feature), updated tests to function with current logic
 - James: Finished filtering and 5km filter. Changing UML tables.
-- Eason:
+- Eason: Finished Implementing Following Page
 
 
 
