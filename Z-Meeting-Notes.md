@@ -82,3 +82,35 @@
 - Luis: Assigend: For you page
 - James: Assigned: Map
 - Eason: Assigned: Profile filters
+
+## WED Mar 19, 2025
+- All members attended and discussed what was finished/in progress
+- Sheldon:
+- Liqi: 
+- Joao: 
+- Luis: 
+- James: Finished map pins for current user
+- Eason:
+
+## WED Mar 26, 2025
+- All members attended and discussed what was finished/in progress
+- Sheldon:
+- Liqi: 
+- Joao: 
+- Luis: 
+- James: Working on filtering and 5km filter.
+- Eason:
+
+## SUN Mar 30, 2025
+- All members attended and merged all branches as well as added finishing touches
+- Sheldon:
+- Liqi: 
+- Joao: 
+- Luis: 
+- James: Finished filtering and 5km filter. Changing UML tables.
+- Eason:
+
+
+
+
+
