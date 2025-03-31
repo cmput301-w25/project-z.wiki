@@ -106,7 +106,7 @@
 - Sheldon: cleaned up UI and added user commenting 
 - Liqi: 
 - Joao: 
-- Luis: 
+- Luis: Finished Wow factor (For You feature), updated tests to function with current logic
 - James: Finished filtering and 5km filter. Changing UML tables.
 - Eason:
 
